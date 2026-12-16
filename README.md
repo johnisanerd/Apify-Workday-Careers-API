@@ -101,6 +101,14 @@ The `actors` and `docs` tools let the assistant discover and read Apify docs, wh
 
 Available as an n8n community node, **[n8n-nodes-workday-jobs-api](https://www.npmjs.com/package/n8n-nodes-workday-jobs-api)**. In n8n: Settings, Community Nodes, install `n8n-nodes-workday-jobs-api`, then use it in any workflow (it also works as an AI Agent tool).
 
+<!-- one-click-install:start -->
+## One-click install
+
+Add the Workday Jobs API to your editor as an MCP server in one click. Each button carries only the server URL; your client opens Apify's sign-in on first use, so no token goes in the link.
+
+[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=workday-careers-api&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20vP3Rvb2xzPWFjdG9ycyxkb2NzLGpvaG52Yy93b3JrZGF5LWNhcmVlcnMtYXBpIn0%3D) [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=workday-careers-api&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Dactors%2Cdocs%2Cjohnvc%2Fworkday-careers-api%22%7D) [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=workday-careers-api&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Dactors%2Cdocs%2Cjohnvc%2Fworkday-careers-api%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) [![Add to Replit](https://replit.com/badge?caption=Add%20to%20Replit)](https://replit.com/integrations?mcp=eyJkaXNwbGF5TmFtZSI6IldvcmtkYXkgSm9icyBBUEkiLCJiYXNlVXJsIjoiaHR0cHM6Ly9tY3AuYXBpZnkuY29tLz90b29scz1hY3RvcnMsZG9jcyxqb2hudmMvd29ya2RheS1jYXJlZXJzLWFwaSJ9)
+<!-- one-click-install:end -->
+
 ## Install in Claude Cowork Desktop
 
 ![Install in Claude Cowork Desktop](https://raw.githubusercontent.com/johnisanerd/ApifyPublicData/main/assets/guides/install_mcp_into_claude_desktop.png)
